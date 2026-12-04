@@ -36,5 +36,5 @@ AplikasiBuku/
 ```
 
 ## Screenshot
-![Tampilan Utama](screenshots/tampilan-utama.png)
-![Tambah/Ubah Data](screenshots/tambah-data.png)
+![Tampilan Utama](screenshots/Screenshot 2026-12-04 184655.png)
+![Tambah/Ubah Data](screenshots/Screenshot 2026-12-04 185208.png)
