@@ -2,9 +2,6 @@ import java.io.*;
 import java.time.Year;
 import java.util.*;
 
-/**
- * Mengelola kumpulan data Buku (Collections) dan penyimpanan ke file CSV (File I/O).
- */
 public class BukuRepository {
     private static final String HEADER = "id,judul,penulis,tahun,stok";
 
