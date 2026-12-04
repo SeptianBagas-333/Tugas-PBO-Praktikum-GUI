@@ -1,9 +1,9 @@
 # Aplikasi Manajemen Data Buku Perpustakaan
 
 ## Identitas
-- **Nama  :** (isi nama kamu)
-- **NIM   :** (isi NIM kamu)
-- **Kelas :** (isi kelas kamu)
+- **Nama  :** Septian Bagas Trihadiansyah
+- **NIM   :** L0125067
+- **Kelas :** Kelas C
 
 ## Deskripsi Program
 Aplikasi desktop berbasis **Java Swing** untuk mengelola data buku perpustakaan.
@@ -34,13 +34,6 @@ AplikasiBuku/
 ├── screenshots/
 └── README.md
 ```
-
-## Cara Menjalankan
-```bash
-javac -d bin src/*.java
-java -cp bin Main
-```
-Atau buka folder di VS Code lalu klik **Run** pada `Main.java` (butuh *Extension Pack for Java*).
 
 ## Screenshot
 ![Tampilan Utama](screenshots/tampilan-utama.png)
