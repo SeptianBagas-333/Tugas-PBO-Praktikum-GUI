@@ -27,7 +27,6 @@ public class Buku {
     public void setTahun(int tahun) { this.tahun = tahun; }
     public void setStok(int stok) { this.stok = stok; }
 
-    /** Ubah objek menjadi satu baris CSV. */
     public String toCsv() {
         return String.join(",", id, judul, penulis,
                 String.valueOf(tahun), String.valueOf(stok));
