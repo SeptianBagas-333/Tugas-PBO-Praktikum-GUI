@@ -1,8 +1,8 @@
-import javax.swing.*;
-import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 import java.io.IOException;
 import java.util.List;
+import javax.swing.*;
+import javax.swing.table.DefaultTableModel;
 
 /**
  * Tampilan GUI utama (Java Swing).
@@ -42,7 +42,7 @@ public class MainFrame extends JFrame {
         muatData();
     }
 
-    // ---------- Susunan komponen ----------
+    // Susunan Layout GUI
 
     private JPanel buatPanelForm() {
         JPanel p = new JPanel(new GridBagLayout());
@@ -104,7 +104,7 @@ public class MainFrame extends JFrame {
         return p;
     }
 
-    // ---------- Aksi CRUD ----------
+    // CRUD 
 
     private void aksiTambah() {
         try {
@@ -158,8 +158,6 @@ public class MainFrame extends JFrame {
         }
     }
 
-    // ---------- File I/O ----------
-
     private void muatData() {
         try {
             repo.load();
@@ -181,8 +179,6 @@ public class MainFrame extends JFrame {
         }
     }
 
-    // ---------- Helper tampilan ----------
-
     private void tampilkan(List<Buku> data) {
         model.setRowCount(0);
         for (Buku b : data) {
@@ -199,7 +195,7 @@ public class MainFrame extends JFrame {
         txtPenulis.setText(model.getValueAt(r, 2).toString());
         txtTahun.setText(model.getValueAt(r, 3).toString());
         txtStok.setText(model.getValueAt(r, 4).toString());
-        txtId.setEditable(false); // ID tidak boleh diubah saat edit
+        txtId.setEditable(false);
     }
 
     private void bersihkanForm() {

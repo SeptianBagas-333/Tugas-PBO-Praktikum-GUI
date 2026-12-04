@@ -33,7 +33,6 @@ public class Buku {
                 String.valueOf(tahun), String.valueOf(stok));
     }
 
-    /** Buat objek Buku dari satu baris CSV (String operation: split, trim). */
     public static Buku fromCsv(String baris) throws DataException {
         String[] p = baris.split(",", -1);
         if (p.length != 5) {

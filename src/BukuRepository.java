@@ -16,7 +16,6 @@ public class BukuRepository {
         this.filePath = filePath;
     }
 
-    // ===================== FILE I/O =====================
 
     /** Membaca data dari file CSV. */
     public void load() throws IOException, DataException {
@@ -54,7 +53,7 @@ public class BukuRepository {
         }
     }
 
-    // ===================== STRING OPERATION =====================
+    // STRING OPERATION
 
     /** Hapus koma (agar CSV aman), rapikan spasi berlebih. */
     public static String bersihkan(String teks) {
@@ -73,7 +72,7 @@ public class BukuRepository {
         return String.join(" ", kata);
     }
 
-    // ===================== VALIDASI =====================
+    // VALIDASI 
 
     /** Validasi input form lalu bentuk objek Buku. */
     public Buku buatBuku(String id, String judul, String penulis,
@@ -103,7 +102,7 @@ public class BukuRepository {
         return new Buku(id, judul, penulis, tahun, stok);
     }
 
-    // ===================== CRUD =====================
+    // CRUD
 
     public void tambah(Buku buku) throws DataException {
         if (kumpulanId.contains(buku.getId())) {
@@ -142,7 +141,7 @@ public class BukuRepository {
         throw new DataException("Data dengan ID " + id + " tidak ditemukan!");
     }
 
-    // ===================== CARI & URUT =====================
+    // CARI & URUT
 
     /** Cari berdasarkan kata kunci pada id, judul, atau penulis. */
     public List<Buku> cari(String kataKunci) {
