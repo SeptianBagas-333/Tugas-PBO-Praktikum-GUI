@@ -1,9 +1,9 @@
 # Aplikasi Manajemen Data Buku Perpustakaan
 
 ## Identitas
-- **Nama  :** (isi nama kamu)
-- **NIM   :** (isi NIM kamu)
-- **Kelas :** (isi kelas kamu)
+- **Nama  :** Septian Bagas Trihadiansyah
+- **NIM   :** L0125067
+- **Kelas :** Kelas C
 
 ## Deskripsi Program
 Aplikasi desktop berbasis **Java Swing** untuk mengelola data buku perpustakaan.
