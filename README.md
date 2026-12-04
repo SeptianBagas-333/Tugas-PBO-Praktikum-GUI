@@ -35,13 +35,6 @@ AplikasiBuku/
 └── README.md
 ```
 
-## Cara Menjalankan
-```bash
-javac -d bin src/*.java
-java -cp bin Main
-```
-Atau buka folder di VS Code lalu klik **Run** pada `Main.java` (butuh *Extension Pack for Java*).
-
 ## Screenshot
 ![Tampilan Utama](screenshots/tampilan-utama.png)
 ![Tambah/Ubah Data](screenshots/tambah-data.png)
